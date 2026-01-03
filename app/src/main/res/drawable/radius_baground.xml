@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Warna latar belakang kotak pencarian -->
+    <solid android:color="@color/white" />
+
+    <!-- Radius untuk membuat sudut melengkung -->
+    <corners android:radius="16dp" />
+
+    <!-- Padding dalam kotak pencarian -->
+    <padding
+        android:left="10dp"
+        android:top="10dp"
+        android:right="10dp"
+        android:bottom="10dp" />
+
+    <!-- Opsional: Border (garis tepi) -->
+    <stroke
+        android:width="1dp"
+        android:color="@color/gray" />
+</shape>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green">#006400</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#7D7B7B</color>
+    <color name="light">#ABABAB</color>
+    <color name="green_muda">#B6FFA1</color>
+    <color name="green_muda1">#8ABFA3</color>
+    <color name="blue">#0D92F4</color>
+    <color name="blue_muda">#77CDFF</color>
+    <color name="green_muda2">#06D001</color>
+
+    <color name="ABU_ABU">#BAC8D9</color>
+    <color name="NAVY">#193940</color>
+    <color name="HIJAU_MUDA">#9BF272</color>
+    <color name="HIJAU_PUDAR">#7ABF5A</color>
+
+    <color name="HITAM">#1C1C1C</color>
+    <color name="HIJAU_PEKAT">#23714D</color>
+    <color name="CREAM">#F1CCBA</color>
+
+    <color name="soft_green">#23714D</color> <color name="soft_green_dark">#006400</color> <color name="soft_grey_bg">#F5F5F5</color> <color name="soft_pink">#F1CCBA</color> <color name="grey_text">#7D7B7B</color> <color name="grey_button_bg">#E0E0E0</color> </resources>

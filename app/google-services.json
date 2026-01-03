@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "616840896504",
+    "firebase_url": "https://growdenpmob-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "growdenpmob",
+    "storage_bucket": "growdenpmob.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616840896504:android:0c18e859aa8d3b0fd8800d",
+        "android_client_info": {
+          "package_name": "com.pmobtugasakhir.growden"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIGzUgvL0kkVs6BNwvtT3otZFKEtrmGxY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
